@@ -1,0 +1,12 @@
+{
+  "appId": "com.dungeon.tabletop",
+  "appName": "Подземелье",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f4efe4"
+  }
+}

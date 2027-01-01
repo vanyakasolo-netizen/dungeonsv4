@@ -1,0 +1,6 @@
+{
+  "name": "Подземелье",
+  "description": "Офлайн-адаптация настольной игры в жанре dungeon crawler для 2–4 игроков на одном планшете.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
